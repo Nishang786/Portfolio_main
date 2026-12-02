@@ -11,8 +11,8 @@ export function ExperienceSection() {
     <SectionShell
       id="experience"
       eyebrow="My Experience"
-      title="My experience is centered on scale, precision, and product-minded engineering."
-      description="I want the pattern to be obvious quickly: large datasets, measurable performance gains, and systems that move from model logic into usable workflows."
+      title="I build automation, data pipelines, and AI-powered products."
+      description="From client requirements to production delivery, my work spans business reporting, document processing, and full-stack applications with measurable results."
     >
       <div className="relative">
         <div className="absolute left-[15px] top-8 h-[calc(100%-4rem)] w-px bg-[linear-gradient(180deg,rgba(34,211,238,0.45),rgba(139,92,246,0.32),rgba(255,255,255,0.04))] lg:hidden" />
@@ -52,7 +52,7 @@ export function ExperienceSection() {
                         {item.role}
                       </h3>
                       <p className="mt-1 text-sm text-slate-400">
-                        {item.company} · {item.location}
+                        {item.company}{item.location ? ` · ${item.location}` : ""}
                       </p>
                     </div>
                     <span className="rounded-full border border-white/10 bg-slate-950/60 px-3 py-1 text-xs uppercase tracking-[0.2em] text-slate-400">

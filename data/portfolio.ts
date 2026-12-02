@@ -191,47 +191,61 @@ export const skillGroups: SkillGroup[] = [
 // ── Experience ────────────────────────────────────────────────
 export const experienceItems: ExperienceItem[] = [
   {
-    role: "AI & Data Analytics Engineer",
+    role: "AI & Data Engineer Intern",
     company: "Sontai",
     location: "Maynooth, Ireland",
     period: "May 2026 – Present",
     summary:
-      "I am engineering a modular Python and Streamlit AI analytics application for maintainable, LLM-driven insight generation and reproducible local execution.",
+      "I build automation and data pipelines that turn manual workflows and inconsistent source data into reliable business reporting, working with clients from requirements through production delivery.",
     highlights: [
-      "Engineered a modular Python/Streamlit AI application with separated agents, workflows, graph, models, and utils layers to support maintainable LLM-driven insight generation.",
-      "Implemented structured insight generation using prompt orchestration, JSON schema validation, API integration, and Docker-based environment setup for reproducible local execution.",
+      "Built a Power Automate service to draft tailored client emails and send weekly AI business summaries.",
+      "Built Azure Databricks ETL for €34M+ in sales data, resolving gaps and source inconsistencies.",
+      "Gathered requirements from clients including Reckitt, refining reporting tools from prototype to production.",
+      "Created 41 assertions across 4 regression suites, identifying 8 defects and verifying release rollback.",
     ],
-    techUsed: ["Python", "Streamlit", "LLMs", "Prompt Engineering", "JSON Schema", "APIs", "Docker"],
+    techUsed: ["Power Automate", "Azure Databricks", "ETL", "Data Quality", "Regression Testing"],
+  },
+  {
+    role: "Technical Lead",
+    company: "VestPal – Citi Upstart",
+    location: "",
+    period: "Oct 2025 – May 2026",
+    summary:
+      "I led delivery of an AI-powered financial literacy platform, defining API contracts and coordinating frontend-backend integration across Next.js and FastAPI.",
+    highlights: [
+      "Led Next.js/FastAPI delivery, defining API contracts and coordinating frontend-backend integration.",
+      "Delivered an AI-powered financial literacy platform that attracted 150+ waitlist sign-ups.",
+      "Integrated market-data APIs and MongoDB; added 24 pytest tests, input validation, and rate limits.",
+    ],
+    techUsed: ["Next.js", "FastAPI", "Python", "REST APIs", "MongoDB", "pytest"],
   },
   {
     role: "Python Developer",
-    company: "Com1 Communication Technologies Pvt. Ltd.",
-    location: "India (Remote)",
-    period: "Jan 2025 – Jul 2025",
+    company: "Com1 Communication Technologies",
+    location: "UK / India",
+    period: "May 2024 – Jul 2025",
     summary:
-      "I built production-grade machine learning and retrieval systems for data-heavy operational workflows, owning the full pipeline from data ingestion to deployed inference.",
+      "I automated manual processing and document workflows with Python, FastAPI, and RAG, and connected APIs and SQL services to automate data flows.",
     highlights: [
-      "Designed and shipped an ML address-matching pipeline across 4.6M records, achieving 97% accuracy through iterative feature engineering, ensemble modeling, and rigorous cross-validation.",
-      "Reduced end-to-end processing and inference latency by 94% through vectorized computation, query optimization, and async pipeline redesign.",
-      "Built a RAG assistant enabling natural-language querying over internal SQL databases — replacing manual data lookups for non-technical operators.",
-      "Engineered reusable preprocessing and feature extraction modules applied across multiple internal datasets, cutting onboarding time for new data sources.",
-      "Documented model performance benchmarks, pipeline architecture, and API contracts to meet internal engineering review standards.",
+      "Automated a manual workflow with Python/FastAPI, cutting processing from 5 minutes to 18 seconds.",
+      "Built a RAG bid-writing service to ingest PDF/DOCX documents and produce source-linked responses.",
+      "Integrated HTTP APIs and SQL services through Apache NiFi and AWS Glue to automate data flows.",
     ],
-    techUsed: ["Python", "Scikit-learn", "PostgreSQL", "RAG", "LangChain", "FastAPI", "Docker", "SQL"],
+    techUsed: ["Python", "FastAPI", "RAG", "HTTP APIs", "SQL", "Apache NiFi", "AWS Glue"],
   },
   {
-    role: "Software Engineering Intern",
-    company: "Astrotech India",
+    role: "Software Developer",
+    company: "Astrotech",
     location: "India",
-    period: "Apr 2021 – Jul 2021",
+    period: "Dec 2023 – May 2024 · Project",
     summary:
-      "I contributed geospatial product functionality to a live travel platform, working across mobile and backend streams in a coordinated delivery cycle.",
+      "I built hotel-data collection tools and a paid travel-mapping add-on, collaborating across teams on a companion mobile application.",
     highlights: [
-      "Developed and shipped a production geospatial feature used within a live travel application, coordinating with the mobile team on API contracts and data formats.",
-      "Collaborated across backend and cross-platform mobile teams to deliver a feature end-to-end, gaining early exposure to real-world software delivery cycles.",
-      "Participated in sprint planning, code reviews, and documentation practices within an Agile engineering team.",
+      "Built hotel-data web scrapers with BeautifulSoup to collect information from online sources.",
+      "Built a paid travel-mapping add-on with Angular, TypeScript, and Leaflet.js, generating new revenue.",
+      "Collaborated on a companion mobile application using Ionic and Capacitor with cross-functional teams.",
     ],
-    techUsed: ["Python", "REST APIs", "Geospatial Libraries", "Mobile Backend Integration"],
+    techUsed: ["BeautifulSoup", "Angular", "TypeScript", "Leaflet.js", "Ionic", "Capacitor"],
   },
 ];
 
