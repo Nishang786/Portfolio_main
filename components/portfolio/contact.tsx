@@ -44,6 +44,7 @@ export function ContactSection() {
             <div className="mt-8 flex flex-wrap gap-3">
               {[
                 "Based in Dublin",
+                "Stamp 1G holder",
                 "Open to hybrid and remote",
                 "AI, data, and ML roles"
               ].map((item) => (

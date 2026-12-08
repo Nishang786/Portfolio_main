@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: "%s | My Portfolio"
   },
   description:
-    "My personal portfolio as a Data Analytics master's student and AI/Data Engineer building scalable AI systems, RAG applications, and intelligent data products.",
+    "My personal portfolio as an AI/Data Engineer and MSc Data Analytics graduate based in Dublin, Ireland, holding Stamp 1G and building scalable AI systems, RAG applications, and intelligent data products.",
   keywords: [
     "Nishang Lingalwar",
     "AI Engineer",

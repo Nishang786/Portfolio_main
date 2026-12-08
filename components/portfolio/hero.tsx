@@ -59,7 +59,8 @@ export function HeroSection() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.18 }}
             >
-              I&apos;m a Data Analytics master&apos;s student based in Ireland, focused on
+              I&apos;m an AI and data engineer based in Ireland with a completed MSc
+              in Data Analytics from the National College of Ireland, focused on
               LLM applications, retrieval pipelines, and scalable machine learning
               systems. I like turning technically complex work into software that
               feels clear, fast, and useful on the other side.
@@ -72,7 +73,8 @@ export function HeroSection() {
             >
               {[
                 "Based in Dublin, Ireland",
-                "MSc Data Analytics at NCI",
+                "MSc Data Analytics · NCI Graduate",
+                "Stamp 1G holder",
                 "Open to AI, data, and ML roles"
               ].map((item) => (
                 <span

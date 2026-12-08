@@ -105,7 +105,8 @@ export const heroMetrics = [
 // ── About ─────────────────────────────────────────────────────
 export const aboutHighlights = [
   "I graduated with First Class Honors (B.Tech) and a Minor in AI & ML from Ramdeobaba University.",
-  "I am currently pursuing an MSc in Data Analytics at National College of Ireland (2025–2026).",
+  "I have completed an MSc in Data Analytics at National College of Ireland (2025–2026).",
+  "I am based in Dublin, Ireland, and currently hold Stamp 1G.",
   "I specialize in RAG systems, LLM-native application design, and production-ready Python backends.",
   "I have shipped ML pipelines at scale — 4.6M records, 97% accuracy, 94% latency reduction in production.",
   "I build end-to-end data products: from raw ingestion and profiling through model deployment and monitoring.",
@@ -402,7 +403,7 @@ export const educationItems: EducationItem[] = [
     location: "Dublin, Ireland",
     period: "2025 – 2026",
     details:
-      "Advanced study in applied analytics, machine learning, and intelligent systems with emphasis on production-relevant methods, statistical modeling, and data engineering. Research focus spans LLM-augmented analytics pipelines, smart city data governance, and sustainability-oriented data systems.",
+      "Completed an MSc in Data Analytics with advanced study in applied analytics, machine learning, and intelligent systems, with emphasis on production-relevant methods, statistical modeling, and data engineering. Research focused on LLM-augmented analytics pipelines, smart city data governance, and sustainability-oriented data systems.",
     highlights: [
       "Applied ML and deep learning for real-world analytical use cases",
       "Data governance, ethics, and EU regulatory frameworks (GDPR)",
@@ -451,4 +452,4 @@ export const socialLinks: SocialLink[] = [
 
 // ── Recruiter Note ────────────────────────────────────────────
 export const recruiterNote =
-  "I am open to AI engineering, machine learning engineering, data engineering, and applied analytics roles — with particular interest in teams building LLM-native products, intelligent data platforms, or production ML systems. Based in Dublin, Ireland. Open to hybrid, on-site, and remote-first international opportunities.";
+  "I am open to AI engineering, machine learning engineering, data engineering, and applied analytics roles — with particular interest in teams building LLM-native products, intelligent data platforms, or production ML systems. MSc Data Analytics graduate, based in Dublin, Ireland, and currently holding Stamp 1G. Open to hybrid, on-site, and remote-first international opportunities.";

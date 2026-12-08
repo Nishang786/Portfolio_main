@@ -10,7 +10,7 @@ const cards = [
   {
     title: "Academic Trajectory",
     description:
-      "I am currently pursuing an MSc in Data Analytics at National College of Ireland after graduating with First Class Honors.",
+      "I have completed an MSc in Data Analytics at National College of Ireland, building on a B.Tech with First Class Honors.",
     icon: GraduationCap
   },
   {
@@ -44,9 +44,9 @@ export function AboutSection() {
           className="surface-ring glass-panel rounded-[32px] p-8"
         >
           <p className="text-lg leading-9 text-slate-200 sm:text-xl">
-            I pair academic rigor with production discipline. I am currently pursuing
-            an MSc in Data Analytics at the National College of Ireland and I bring a
-            First Class Honors background into every build, whether that means
+            I pair academic rigor with production discipline. I have completed
+            an MSc in Data Analytics at the National College of Ireland and bring a
+            B.Tech with First Class Honors into every build, whether that means
             designing NLP pipelines, retrieval-augmented systems, or scalable
             analytical interfaces for real users.
           </p>
