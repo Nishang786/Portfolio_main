@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     siteName: "Nishang Lingalwar Portfolio",
     images: [
       {
-        url: "/og-image.svg",
+        url: "/og-image.png",
         width: 1200,
         height: 630,
         alt: "Nishang Lingalwar portfolio preview",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     title: "Nishang Lingalwar — AI & Data Engineer",
     description:
       "I build scalable AI systems, LLM applications, and data engineering work from Ireland.",
-    images: ["/og-image.svg"],
+    images: ["/og-image.png"],
   },
   icons: {
     icon: "/icon.svg",
@@ -76,6 +76,9 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={`${headingFont.variable} ${bodyFont.variable}`}>
+        <noscript>
+          <style>{`[data-reveal], .hero-copy [style] { opacity: 1 !important; transform: none !important; }`}</style>
+        </noscript>
         <a
           href="#content"
           className="sr-only z-[100] bg-[#23251f] px-4 py-3 text-sm text-[#f3f2eb] focus:not-sr-only focus:fixed focus:left-4 focus:top-4"

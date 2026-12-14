@@ -61,7 +61,7 @@ export function SelectedWork() {
             </p>
           </div>
         </Reveal>
-        <div className="work-filters" aria-label="Filter projects">
+        <div className="work-filters" role="group" aria-label="Filter projects">
           {filters.map((item) => (
             <button
               key={item}

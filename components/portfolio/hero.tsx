@@ -24,7 +24,7 @@ export function HeroSection() {
     target: ref,
     offset: ["start start", "end start"],
   });
-  const photoY = useTransform(scrollYProgress, [0, 1], [0, 85]);
+  const photoY = useTransform(scrollYProgress, [0, 1], [0, -20]);
   const x = useMotionValue(0);
   const y = useMotionValue(0);
   const rotateX = useSpring(y, { stiffness: 120, damping: 20 });
@@ -171,6 +171,7 @@ export function HeroSection() {
       </div>
       <div
         className="ticker"
+        role="img"
         aria-label="Python, SQL, FastAPI, machine learning, data engineering, RAG systems"
       >
         <div className="ticker-track" aria-hidden="true">

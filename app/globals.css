@@ -5,7 +5,7 @@
 :root {
   --paper: #f3f2eb;
   --ink: #23251f;
-  --muted: #6d6f64;
+  --muted: #626558;
   --line: #d6d7cd;
   --lime: #d2ed73;
   --dark: #23251f;
@@ -638,7 +638,7 @@ h1 em {
 }
 .work-filters button span {
   font: 8px var(--font-mono);
-  opacity: 0.65;
+  opacity: 1;
 }
 .project-row {
   display: grid;
@@ -923,7 +923,7 @@ h1 em {
 }
 .model-chart text {
   font: 7px var(--font-mono);
-  fill: #635b4b88;
+  fill: #635b4b;
 }
 .project-art:hover .regression-point {
   animation: point-pulse 1.5s ease-in-out infinite;
@@ -1407,7 +1407,7 @@ h1 em {
   font-family: var(--font-heading), sans-serif;
   font-size: 20px;
   letter-spacing: -0.035em;
-  color: #717563;
+  color: #636754;
   transition:
     color 0.2s,
     padding 0.2s;

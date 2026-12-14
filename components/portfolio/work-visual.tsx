@@ -135,7 +135,11 @@ export function WorkVisual({
       </div>
       <div className="visual-bottom">
         <span className="mono">ILLUSTRATIVE SIGNALS</span>
-        <div className="signal-tabs" aria-label="Explore signal types">
+        <div
+          className="signal-tabs"
+          role="group"
+          aria-label="Explore signal types"
+        >
           {["Weather", "Energy", "Trends"].map((label, i) => (
             <button
               key={label}

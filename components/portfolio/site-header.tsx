@@ -46,13 +46,10 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <div className="header-inner container-wide">
-        <a
-          href="#home"
-          className="wordmark"
-          aria-label="Nishang Lingalwar, home"
-          onClick={() => setOpen(false)}
-        >
-          n<span className="wordmark-dot">.</span>
+        <a href="#home" className="wordmark" onClick={() => setOpen(false)}>
+          <span aria-hidden="true">
+            n<span className="wordmark-dot">.</span>
+          </span>
           <span className="wordmark-name">Nishang Lingalwar</span>
         </a>
         <nav className="desktop-nav" aria-label="Main navigation">

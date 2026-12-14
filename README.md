@@ -1,63 +1,31 @@
 # Nishang Lingalwar Portfolio
 
-A premium dark-themed personal portfolio built with Next.js, React, Tailwind CSS, and Framer Motion.
+A personal portfolio built with Next.js, React, Tailwind CSS, and Framer Motion. The design uses warm ivory, charcoal, lime accents, large typography, and original photography.
 
 ## Run locally
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-Then open `http://localhost:3000`.
+Open http://localhost:3000. Use `npm run lint` and `npm run build` to validate changes.
 
-## Folder architecture
+## Current page structure
 
-```text
-app/
-  globals.css
-  icon.svg
-  layout.tsx
-  loading.tsx
-  page.tsx
-components/
-  portfolio/
-    about.tsx
-    achievements.tsx
-    contact.tsx
-    education.tsx
-    experience.tsx
-    footer.tsx
-    hero.tsx
-    portfolio-page.tsx
-    project-card.tsx
-    projects.tsx
-    skills.tsx
-  ui/
-    ambient-background.tsx
-    back-to-top.tsx
-    cursor-glow.tsx
-    floating-nav.tsx
-    magnetic-button.tsx
-    scroll-progress.tsx
-    section-divider.tsx
-    section-shell.tsx
-data/
-  portfolio.ts
-lib/
-  utils.ts
-public/
-  icon.svg
-  og-image.svg
-```
+`components/portfolio/portfolio-page.tsx` composes the active design:
 
-## Content and asset updates
+- `site-header.tsx`: sticky navigation, mobile menu, active section, and scroll progress.
+- `hero.tsx`: animated introduction, portrait interaction, and scrolling technology strip.
+- `selected-work.tsx`: project filters, expandable details, and hackathon work.
+- `work-visual.tsx`: interactive, illustrative project diagrams. These are system illustrations rather than project screenshots or live analytical results.
+- `profile-sections.tsx`: about, education, career accordion, keyboard-accessible skills selector, achievements, contact, and footer.
+- `components/ui/reveal.tsx`: shared scroll entrance animation.
 
-- Update contact links and social URLs in `data/portfolio.ts`.
-- Swap placeholder demo URLs in `data/portfolio.ts`.
-- Replace `public/og-image.svg`, `public/icon.svg`, and `app/icon.svg` when final brand assets are ready.
+## Content and assets
 
-## Notes
+Career, project, skills, education, achievement, and contact records live in `data/portfolio.ts`. Short project introductions and visual treatments live in `selected-work.tsx`; personal introductions live in `hero.tsx` and `profile-sections.tsx`.
 
-- The contact form is intentionally UI-only and ready to connect to Formspree, Resend, or a custom API route.
-- The site uses data-driven arrays for sections so profile updates stay centralized.
+Global styles and responsive layouts are in `app/globals.css`. Metadata is in `app/layout.tsx`. Portraits, favicon, and sharing preview are in `public/`; the app icon is in `app/icon.svg`.
+
+The portfolio respects the visitor’s reduced-motion preference. Contact links use email, LinkedIn, and GitHub directly; copying the email address uses the browser clipboard when available.
