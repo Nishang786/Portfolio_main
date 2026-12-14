@@ -6,20 +6,20 @@ import "./globals.css";
 const headingFont = Space_Grotesk({
   subsets: ["latin"],
   variable: "--font-heading",
-  display: "swap"
+  display: "swap",
 });
 
 const bodyFont = Manrope({
   subsets: ["latin"],
   variable: "--font-body",
-  display: "swap"
+  display: "swap",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://nishang-portfolio.vercel.app"),
   title: {
-    default: "My AI & Data Engineer Portfolio | Nishang Lingalwar",
-    template: "%s | My Portfolio"
+    default: "Nishang Lingalwar — AI & Data Engineer",
+    template: "%s | Nishang Lingalwar",
   },
   description:
     "My personal portfolio as an AI/Data Engineer and MSc Data Analytics graduate based in Dublin, Ireland, holding Stamp 1G and building scalable AI systems, RAG applications, and intelligent data products.",
@@ -33,14 +33,14 @@ export const metadata: Metadata = {
     "FastAPI",
     "RAG",
     "LLM",
-    "Ireland"
+    "Ireland",
   ],
   authors: [{ name: "Nishang Lingalwar" }],
   creator: "Nishang Lingalwar",
   openGraph: {
-    title: "My AI & Data Engineer Portfolio | Nishang Lingalwar",
+    title: "Nishang Lingalwar — AI & Data Engineer",
     description:
-      "I build AI systems, machine learning pipelines, and data products for scale, precision, and recruiter-ready impact.",
+      "A little curiosity. A lot of building. AI systems, data pipelines, and useful software by Nishang Lingalwar, based in Dublin.",
     url: "https://nishang-portfolio.vercel.app",
     siteName: "Nishang Lingalwar Portfolio",
     images: [
@@ -48,39 +48,37 @@ export const metadata: Metadata = {
         url: "/og-image.svg",
         width: 1200,
         height: 630,
-        alt: "Nishang Lingalwar portfolio preview"
-      }
+        alt: "Nishang Lingalwar portfolio preview",
+      },
     ],
     locale: "en_IE",
-    type: "website"
+    type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "My AI & Data Engineer Portfolio | Nishang Lingalwar",
+    title: "Nishang Lingalwar — AI & Data Engineer",
     description:
       "I build scalable AI systems, LLM applications, and data engineering work from Ireland.",
-    images: ["/og-image.svg"]
+    images: ["/og-image.svg"],
   },
   icons: {
     icon: "/icon.svg",
     shortcut: "/icon.svg",
-    apple: "/icon.svg"
-  }
+    apple: "/icon.svg",
+  },
 };
 
 export default function RootLayout({
-  children
+  children,
 }: Readonly<{
   children: ReactNode;
 }>) {
   return (
-    <html lang="en" className="bg-slate-950" suppressHydrationWarning>
-      <body
-        className={`${headingFont.variable} ${bodyFont.variable} min-h-screen bg-slate-950 text-slate-100 antialiased`}
-      >
+    <html lang="en" suppressHydrationWarning>
+      <body className={`${headingFont.variable} ${bodyFont.variable}`}>
         <a
           href="#content"
-          className="sr-only z-[80] rounded-full bg-slate-900 px-4 py-2 text-sm text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+          className="sr-only z-[100] bg-[#23251f] px-4 py-3 text-sm text-[#f3f2eb] focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
         >
           Skip to content
         </a>
